@@ -1,0 +1,446 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandani Yadav | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon: replace these files in assets/ with your logo versions -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
+</head>
+<body>
+
+  <!--  CURSOR  -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!--  NAV  -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">CY<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="https://github.com/chandani9189" target="_blank" class="nav-icon-btn" aria-label="GitHub">
+          <i class="ti ti-brand-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/chandaniyadav07" target="_blank" class="nav-icon-btn" aria-label="LinkedIn">
+          <i class="ti ti-brand-linkedin"></i>
+        </a>
+        <a href="assets/Chandani-Yadav-Resume.pdf" class="btn-nav-resume" download="Chandani-Yadav-Resume.pdf">
+          <i class="ti ti-download"></i> Resume
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!--  HOME  -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-inner">
+
+      <!-- Text Column -->
+      <div class="hero-text-col">
+        <div class="hero-badge" data-reveal="up" data-delay="0">
+          <span class="pulse-dot"></span>
+          Available for opportunities
+        </div>
+
+        <p class="hero-greeting" data-reveal="up" data-delay="1">Hello, I'm</p>
+
+        <h1 class="hero-name" data-reveal="up" data-delay="2">
+          Chandani<br /><span class="name-accent">Yadav</span>
+        </h1>
+
+        <div class="hero-role-wrap" data-reveal="up" data-delay="3">
+          <span class="hero-role-highlight">Full Stack Developer</span>
+        </div>
+
+        <p class="hero-sub" data-reveal="up" data-delay="4">
+          Building responsive, scalable web applications with <strong>React.js</strong>, <strong>Node.js</strong>, <strong>Django</strong> &amp; <strong>MongoDB</strong>. Passionate about clean UI and efficient backend systems.
+        </p>
+
+        <div class="hero-tech-tags" data-reveal="up" data-delay="5">
+          <span class="tech-tag">React.js</span>
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Django</span>
+        </div>
+
+        <div class="hero-cta" data-reveal="up" data-delay="6">
+          <a href="#projects" class="btn-primary">
+            <i class="ti ti-folder-open"></i> View Projects
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <i class="ti ti-send"></i> Get in Touch
+          </a>
+          <a href="assets/Chandani-Yadav-Resume.pdf" class="btn-secondary" download="Chandani-Yadav-Resume.pdf">
+            <i class="ti ti-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Photo Column -->
+      <div class="hero-avatar-col" data-reveal="right">
+        <div class="profile-frame">
+          <div class="profile-card">
+            <img src="assets/profile-photo.jpg" alt="Chandani Yadav" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="profile-fallback" aria-hidden="true">
+            </div>
+          </div>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/chandani9189" target="_blank" class="social-chip">
+            <i class="ti ti-brand-github"></i> GitHub
+          </a>
+          <a href="https://linkedin.com/in/chandaniyadav07" target="_blank" class="social-chip">
+            <i class="ti ti-brand-linkedin"></i> LinkedIn
+          </a>
+          <a href="mailto:chandani9189@gmail.com" class="social-chip">
+            <i class="ti ti-mail"></i> Email
+          </a>
+        </div>
+      </div>
+
+      <div class="home-highlights" data-reveal="up" data-delay="7" aria-label="Developer highlights">
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="ti ti-code"></i></div>
+          <h3>Clean Code</h3>
+          <p>Writing maintainable and scalable code.</p>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="ti ti-rocket"></i></div>
+          <h3>Performance</h3>
+          <p>Optimized applications for speed and efficiency.</p>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="ti ti-device-mobile"></i></div>
+          <h3>Responsive</h3>
+          <p>Pixel-perfect designs across all devices.</p>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="ti ti-bulb"></i></div>
+          <h3>Problem Solver</h3>
+          <p>Turning ideas into solutions with logic and creativity.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  ABOUT  -->
+  <section id="about" class="about-section">
+    <div class="section-inner">
+
+      <div class="section-heading" data-reveal="up">
+        <span class="section-eyebrow">Who I Am</span>
+        <h2 class="section-title">About <em>Me</em></h2>
+      </div>
+
+      <div class="about-layout">
+
+        <!-- Left: bio + info + education -->
+        <div class="about-left" data-reveal="left">
+          <p class="about-para">
+            Hi, I'm Chandani Yadav, a passionate Full Stack Developer who loves turning ideas into real, working solutions. I enjoy building beautiful, functional, and user-friendly web applications that create a meaningful impact.
+            I started my journey with a curiosity for how things work on the web, and that curiosity turned into a career I truly love. I'm constantly learning, improving, and exploring new technologies to stay ahead and deliver the best.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item"><i class="ti ti-mail"></i><div><span class="il">Email</span><span class="iv">chandani9189@gmail.com</span></div></div>
+            <div class="info-item"><i class="ti ti-phone"></i><div><span class="il">Phone</span><span class="iv">9082823585</span></div></div>
+            <div class="info-item"><i class="ti ti-map-pin"></i><div><span class="il">Location</span><span class="iv">Titwala, Maharashtra</span></div></div>
+            <div class="info-item"><i class="ti ti-brand-github"></i><div><span class="il">GitHub</span><span class="iv">chandani9189</span></div></div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="about-sub-heading">Education</div>
+          <div class="edu-timeline">
+            <div class="edu-item last">
+              <div class="edu-dot"></div>
+              <div class="edu-body">
+                <span class="edu-year">2023 - 2026</span>
+                <div class="edu-name">B.Sc. IT Graduate - Mumbai University</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Skills -->
+        <div class="about-right" data-reveal="right">
+          <div class="about-sub-heading">Technical Skills</div>
+
+          <div class="skill-cats">
+
+            <div class="skill-cat sk-fe">
+              <div class="sk-cat-hd">
+                <div class="sk-icon fe"><i class="ti ti-layout"></i></div>
+                <span class="sk-title">Frontend</span>
+              </div>
+              <div class="sk-pills">
+                <span class="sk-pill fe">React.js</span>
+                <span class="sk-pill fe">Redux</span>
+                <span class="sk-pill fe">Context API</span>
+                <span class="sk-pill fe">JavaScript ES6+</span>
+                <span class="sk-pill fe">HTML5</span>
+                <span class="sk-pill fe">CSS3</span>
+                <span class="sk-pill fe">Tailwind CSS</span>
+                <span class="sk-pill fe">Bootstrap</span>
+              </div>
+            </div>
+
+            <div class="skill-cat sk-be">
+              <div class="sk-cat-hd">
+                <div class="sk-icon be"><i class="ti ti-server"></i></div>
+                <span class="sk-title">Backend</span>
+              </div>
+              <div class="sk-pills">
+                <span class="sk-pill be">Node.js</span>
+                <span class="sk-pill be">Express.js</span>
+                <span class="sk-pill be">Python</span>
+                <span class="sk-pill be">Django</span>
+                <span class="sk-pill be">REST APIs</span>
+                <span class="sk-pill be">Socket.io</span>
+                <span class="sk-pill be">JWT</span>
+                <span class="sk-pill be">Bcrypt</span>
+                <span class="sk-pill be">RBAC</span>
+                <span class="sk-pill be">MVC</span>
+              </div>
+            </div>
+
+            <div class="skill-cat sk-db">
+              <div class="sk-cat-hd">
+                <div class="sk-icon db"><i class="ti ti-database"></i></div>
+                <span class="sk-title">Database</span>
+              </div>
+              <div class="sk-pills">
+                <span class="sk-pill db">MongoDB</span>
+                <span class="sk-pill db">MySQL</span>
+                <span class="sk-pill db">PostgreSQL</span>
+                <span class="sk-pill db">Schema Design</span>
+                <span class="sk-pill db">Indexing</span>
+                <span class="sk-pill db">Transactions</span>
+              </div>
+            </div>
+
+            <div class="skill-cat sk-tl">
+              <div class="sk-cat-hd">
+                <div class="sk-icon tl"><i class="ti ti-tools"></i></div>
+                <span class="sk-title">Tools &amp; DevOps</span>
+              </div>
+              <div class="sk-pills">
+                <span class="sk-pill tl">Git &amp; GitHub</span>
+                <span class="sk-pill tl">Postman</span>
+                <span class="sk-pill tl">Docker</span>
+                <span class="sk-pill tl">Vercel</span>
+                <span class="sk-pill tl">Render</span>
+                <span class="sk-pill tl">Cloudinary</span>
+                <span class="sk-pill tl">Imagekit</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--  PROJECTS  -->
+  <section id="projects" class="projects-section">
+    <div class="section-inner">
+
+      <div class="section-heading" data-reveal="up">
+        <span class="section-eyebrow">What I've Built</span>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+      </div>
+
+      <div class="proj-grid">
+
+        <!-- Project 1: ServeAI -->
+        <div class="proj-card" data-reveal="up" data-delay="0">
+          <div class="proj-banner banner-mern">
+            <div class="proj-banner-icon"><img src="assets/serveai-logo.png" alt="ServeAI logo" class="proj-banner-logo" /></div>
+            <div class="proj-banner-glow"></div>
+            <span class="proj-badge badge-left">Academic</span>
+            <span class="proj-badge badge-right badge-mern">MERN Stack</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-name">ServeAI Chatbot System</h3>
+            <p class="proj-desc">Real-time chatbot with automated query handling and seamless user interaction. Responsive UI for desktop and mobile with scalable architecture and optimised API handling.</p>
+            <div class="proj-pills">
+              <span class="pp fe">React.js</span>
+              <span class="pp be">Node.js</span>
+              <span class="pp be">Express.js</span>
+              <span class="pp db">MongoDB</span>
+              <span class="pp fe">Tailwind CSS</span>
+              <span class="pp be">JWT</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://serve-ai-teal.vercel.app/" target="_blank" rel="noopener noreferrer" class="pl-fill mern"><i class="ti ti-external-link"></i> Live Project</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: BlogBeat -->
+        <div class="proj-card" data-reveal="up" data-delay="1">
+          <div class="proj-banner banner-django">
+            <div class="proj-banner-icon"><img src="assets/blogbeat-logo.png" alt="BlogBeat logo" class="proj-banner-logo" /></div>
+            <div class="proj-banner-glow"></div>
+            <span class="proj-badge badge-left">Web App</span>
+            <span class="proj-badge badge-right badge-django">Django</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-name">BlogBeat</h3>
+            <p class="proj-desc">Full-featured blogging platform with secure authentication, CRUD operations for posts, and responsive design. Clean backend architecture for maintainability and smooth UX.</p>
+            <div class="proj-pills">
+              <span class="pp tl">Python</span>
+              <span class="pp tl">Django</span>
+              <span class="pp db">SQLite</span>
+              <span class="pp fe">HTML5</span>
+              <span class="pp fe">CSS3</span>
+              <span class="pp be">Django Auth</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://blogbeat-8t1v.onrender.com/" target="_blank" rel="noopener noreferrer" class="pl-fill django"><i class="ti ti-external-link"></i> Live Project</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: E-Commerce -->
+        <div class="proj-card" data-reveal="up" data-delay="2">
+          <div class="proj-banner banner-ecom">
+            <div class="proj-banner-icon"><img src="assets/shopease-logo.png" alt="ShopEase logo" class="proj-banner-logo" /></div>
+            <div class="proj-banner-glow"></div>
+            <span class="proj-badge badge-left">Full Stack</span>
+            <span class="proj-badge badge-right badge-ecom">MERN Stack</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-name">ShopEase - MERN E-Commerce Store</h3>
+            <p class="proj-desc">MERN stack e-commerce platform with product listings, cart flow, user authentication, order handling, and database-driven product management.</p>
+            <div class="proj-pills">
+              <span class="pp fe">React.js</span>
+              <span class="pp be">Node.js</span>
+              <span class="pp be">Express.js</span>
+              <span class="pp db">MongoDB</span>
+              <span class="pp be">JWT</span>
+              <span class="pp fe">Tailwind CSS</span>
+              <span class="pp tl">Cloudinary</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://code-alpha-tasks-8n2d.vercel.app/" target="_blank" rel="noopener noreferrer" class="pl-fill ecom"><i class="ti ti-external-link"></i> Live Project</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="github-bar" data-reveal="up">
+        <div class="github-bar-left">
+          <i class="ti ti-brand-github"></i>
+          <div>
+            <div class="gb-name">More on GitHub</div>
+            <div class="gb-url">github.com/chandani9189</div>
+          </div>
+        </div>
+        <a href="https://github.com/chandani9189" target="_blank" class="btn-secondary" style="font-size:13px">
+          View all repos <i class="ti ti-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  CONTACT  -->
+  <section id="contact" class="contact-section">
+    <div class="section-inner">
+
+      <div class="section-heading" data-reveal="up">
+        <span class="section-eyebrow">Let's Connect</span>
+        <h2 class="section-title">Get in <em>Touch</em></h2>
+        <p class="section-sub">Have a project, collaboration, or opportunity? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-layout">
+
+        <div class="contact-form-wrap" data-reveal="left">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/chandani9189@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="Portfolio Contact Message" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <div class="form-2col">
+              <div class="form-group">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-inp" name="name" placeholder="Full name" minlength="2" required />
+                <span class="form-error">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-inp" name="email" placeholder="your@email.com" required />
+                <span class="form-error">Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <input type="text" class="form-inp" name="subject" placeholder="Project / Collaboration / Opportunity" required />
+              <span class="form-error">Please add a subject.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-ta" name="message" placeholder="Tell me about your project or idea..." minlength="10" required></textarea>
+              <span class="form-error">Please enter at least 10 characters.</span>
+            </div>
+            <button type="submit" class="btn-send">
+              <i class="ti ti-send"></i> Send Message
+            </button>
+            <div class="form-success hidden" id="formSuccess">
+              <i class="ti ti-circle-check"></i> Sending your message...
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info" data-reveal="right">
+          <div class="cinfo-card"><div class="ci-icon"><i class="ti ti-mail"></i></div><div><div class="ci-lbl">Email</div><div class="ci-val">chandani9189@gmail.com</div></div></div>
+          <div class="cinfo-card"><div class="ci-icon"><i class="ti ti-phone"></i></div><div><div class="ci-lbl">Phone</div><div class="ci-val">+91 9082823585</div></div></div>
+          <div class="cinfo-card"><div class="ci-icon"><i class="ti ti-map-pin"></i></div><div><div class="ci-lbl">Location</div><div class="ci-val">Titwala, Maharashtra</div></div></div>
+          <div class="soc-links">
+            <a href="https://github.com/chandani9189" target="_blank" class="soc-link">
+              <i class="ti ti-brand-github"></i> <span>github.com/chandani9189</span>
+            </a>
+            <a href="https://linkedin.com/in/chandaniyadav07" target="_blank" class="soc-link">
+              <i class="ti ti-brand-linkedin"></i> <span>chandaniyadav07</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--  FOOTER  -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">CY.</span>
+      <span class="footer-copy">© 2026 | Chandani Yadav | All Rights Reserved.</span>
+      <span class="footer-role">Full Stack Developer</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
