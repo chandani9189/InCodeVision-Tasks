@@ -1,0 +1,20 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background rounded square -->
+  <rect x="4" y="4" width="92" height="92" rx="22" fill="#0f4c4a"/>
+
+  <!-- Back note (left, coral) -->
+  <rect x="16" y="14" width="42" height="42" rx="8" fill="#e8845a" transform="rotate(-16 37 35)"/>
+
+  <!-- Back note (right, sage) -->
+  <rect x="40" y="44" width="42" height="42" rx="8" fill="#7fae9c" transform="rotate(14 61 65)"/>
+
+  <!-- Front note (cream, on top) -->
+  <rect x="26" y="26" width="48" height="48" rx="9" fill="#fdfaf5" transform="rotate(-4 50 50)"/>
+
+  <!-- Text lines on front note -->
+  <g transform="rotate(-4 50 50)">
+    <rect x="35" y="40" width="28" height="5" rx="2.5" fill="#0f4c4a"/>
+    <rect x="35" y="50" width="28" height="5" rx="2.5" fill="#0f4c4a"/>
+    <rect x="35" y="60" width="17" height="5" rx="2.5" fill="#e8845a"/>
+  </g>
+</svg>
